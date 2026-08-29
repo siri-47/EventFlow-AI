@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e1",
+    "title": "Opening Ceremony",
+    "start": "2026-08-30T09:00:00Z",
+    "location": "Hall A"
+  },
+  {
+    "id": "e2",
+    "title": "Workshop: AI for Events",
+    "start": "2026-08-30T11:00:00Z",
+    "location": "Room 101"
+  },
+  {
+    "id": "e3",
+    "title": "Team Presentations",
+    "start": "2026-09-05T14:00:00Z",
+    "location": "Hall A"
+  }
+]

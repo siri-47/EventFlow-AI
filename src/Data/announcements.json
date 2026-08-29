@@ -1,0 +1,18 @@
+[
+  {
+    "id": "a1",
+    "title": "Welcome to EventFlow AI",
+    "body": "Check-in opens at 8:30 AM.",
+    "urgent": false,
+    "datetime": "2026-08-29T08:00:00Z",
+    "read": false
+  },
+  {
+    "id": "a2",
+    "title": "Submission Deadline Reminder",
+    "body": "Final submissions are due on September 5.",
+    "urgent": true,
+    "datetime": "2026-09-01T09:00:00Z",
+    "read": false
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Johnson",
+    "participantId": "P-1001",
+    "registered": true,
+    "checkedIn": false,
+    "team": "Team A",
+    "submission": {
+      "submitted": false,
+      "deadline": "2026-09-05T23:59:00Z"
+    },
+    "progress": 40
+  },
+  {
+    "id": "2",
+    "name": "Bob Smith",
+    "participantId": "P-1002",
+    "registered": true,
+    "checkedIn": true,
+    "team": "Team B",
+    "submission": {
+      "submitted": true,
+      "deadline": "2026-09-05T23:59:00Z"
+    },
+    "progress": 100
+  },
+  {
+    "id": "3",
+    "name": "Clara Lee",
+    "participantId": "P-1003",
+    "registered": true,
+    "checkedIn": false,
+    "team": "Unassigned",
+    "submission": {
+      "submitted": false,
+      "deadline": "2026-09-10T23:59:00Z"
+    },
+    "progress": 10
+  }
+]
