@@ -37,7 +37,7 @@ return ( <div className="overflow-hidden rounded-2xl border border-indigo-100 bg
 
 ```
       <div>
-        <h3 className="font-bold">EventFlow AI</h3>
+        <h3 className="font-bold">Siri's AI Assistant</h3>
         <p className="text-xs text-white/75">
           ● Online • Ask me anything about your event
         </p>
